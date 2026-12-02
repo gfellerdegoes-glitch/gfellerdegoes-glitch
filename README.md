@@ -10,4 +10,14 @@
 </div>
 
 
+## hi! 👋
 
+> "Everybody in this country should learn how to program a computer, because it teaches you how to think."
+>
+> — Steve Jobs
+
+- 🐍 Python
+- 🌙 Lua
+- ⚙️ C#
+- 💻 Code, bugs and coffee.
+- :3
