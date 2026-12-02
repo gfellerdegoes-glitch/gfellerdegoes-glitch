@@ -23,6 +23,6 @@
 
 - 🐍 Python
 - 🌙 Lua
-- ⚙️ C#
+- 🟣 C#
 - 💻 Code, bugs and coffee.
 - :3
