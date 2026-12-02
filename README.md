@@ -34,10 +34,17 @@
   <img height="160" src="https://github-stats-extended.vercel.app/api/top-langs/?username=gfellerdegoes-glitch&layout=compact&langs_count=16&theme=dracula"/>
 </div>
 
-<br>
 
-<p align="center">
-  <img src="https://i.postimg.cc/0N1cQH6M/typing-text.gif" width="350" alt="Typing Hello World">
-</p>
 
 <br>
+
+<div align="left">
+  <img
+    src="https://i.postimg.cc/0N1cQH6M/typing-text.gif"
+    alt="print hello world"
+    width="350"
+  >
+</div>
+
+<br>
+
