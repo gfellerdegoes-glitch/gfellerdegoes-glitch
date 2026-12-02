@@ -26,3 +26,12 @@
 - 🟣 C#
 - 💻 Code, bugs and coffee.
 - :3
+
+<br>
+
+<div align="center">
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=gfellerdegoes-glitch
+&show_icons=true&theme=dark&hide_border=true&include_all_commits=true">
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gfellerdegoes-glitch
+&layout=compact&theme=dark&hide_border=true">
+</div>
